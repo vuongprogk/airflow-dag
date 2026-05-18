@@ -1,0 +1,23 @@
+# Environment
+.env
+*.pyc
+__pycache__/
+
+# Airflow runtime
+logs/
+airflow.db
+airflow-webserver.pid
+standalone_admin_password.txt
+
+# Synced repo (managed by DAG)
+dags/synced_repo/
+
+# SSH keys — never commit
+*.pem
+*.rsa
+id_rsa
+id_ed25519
+
+# OS
+.DS_Store
+Thumbs.db
