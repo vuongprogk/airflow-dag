@@ -20,7 +20,7 @@ def write_to_logs():
 with DAG(
     dag_id="simple_console_log_test",
     start_date=datetime(2024, 1, 1),
-    schedule_interval=None, # Set to None so it only runs when you manually trigger it
+    schedule=None,  # <-- UPDATED FOR AIRFLOW 3.x
     catchup=False,
     tags=["testing"],
 ) as dag:
